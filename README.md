@@ -136,9 +136,14 @@ Toda análise de vulnerabilidade segue um formato estruturado contendo:
 
 ### Evidências (`imagens/`)
 
-- `imagens/01-analise-sql-injection.png` — Análise inicial de vulnerabilidade SQL Injection com avaliação de risco.
-- `imagens/02-validacao-consulta-parametrizada.png` — Validação da correção utilizando consulta parametrizada.
-- `imagens/03-perguntas-de-contexto.png` — Postura investigativa fazendo perguntas de contexto antes de sugerir comandos.
+- **Análise inicial de vulnerabilidade SQL Injection com avaliação de risco:**
+  ![Análise SQL Injection](imagens/01-analise-sql-injection.png)
+
+- **Validação da correção utilizando consulta parametrizada:**
+  ![Validação Consulta Parametrizada](imagens/02-validacao-consulta-parametrizada.png)
+
+- **Postura investigativa fazendo perguntas de contexto antes de sugerir comandos:**
+  ![Perguntas de Contexto](imagens/03-perguntas-de-contexto.png)
 
 ---
 
